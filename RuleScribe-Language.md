@@ -1,8 +1,6 @@
-## Next: RuleScribe Language
-
 Now that you've learned how to install and use RuleScribe, you may want to dive deeper into the RuleScribe language to leverage its full potential. Here are some topics you might explore next:
 
-1. **Rule Syntax:** Understand the syntax for defining rules in RuleScribe, including the structure of rules, conditions, and actions.
+1. **[RuleScribe Syntax](https://github.com/loghmanb/rulescribe/wiki/RuleScribe-Syntax):** Understand the syntax for defining rules in RuleScribe, including the structure of rules, conditions, and actions.
 
 2. **Built-in Functions:** Explore the built-in functions provided by RuleScribe and learn how to use them to perform various actions within your rules.
 
@@ -17,3 +15,5 @@ Now that you've learned how to install and use RuleScribe, you may want to dive 
 7. **Case Studies and Examples:** Explore real-world case studies and examples of how RuleScribe is used in different industries and domains to solve complex business problems.
 
 By delving into these topics, you'll be able to harness the full power of RuleScribe and unlock new possibilities for automating decision-making and streamlining business processes in your applications.
+
+Next: [RuleScribe Syntax](https://github.com/loghmanb/rulescribe/wiki/RuleScribe-Syntax)
