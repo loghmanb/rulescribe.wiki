@@ -50,8 +50,10 @@ To leverage the power of rule engines in your applications, you can install Rule
 npm install rulescribe
 ```
 
-- For detailed documentation [RuleScribe API documentation](https://github.com/loghmanb/rulescribe/wiki)
-- For usage examples, refer to the [RuleScribe Example](https://github.com/loghmanb/rulescribe-example).
+- [RuleScribe Tutorial](https://github.com/loghmanb/rulescribe/wiki/Tutorial)
+- [RuleScribe Language](https://github.com/loghmanb/rulescribe/wiki/RuleScribe-Language)
+- Detailed documentation [RuleScribe API documentation](https://github.com/loghmanb/rulescribe/wiki)
+- Examples, refer to the [RuleScribe Example](https://github.com/loghmanb/rulescribe-example).
 
 ### The Need for Rule Engines
 
