@@ -2,7 +2,7 @@ Now that you've learned how to install and use RuleScribe, you may want to dive 
 
 1. **[RuleScribe Syntax](https://github.com/loghmanb/rulescribe/wiki/RuleScribe-Syntax):** Understand the syntax for defining rules in RuleScribe, including the structure of rules, conditions, and actions.
 
-2. **Built-in Functions:** Explore the built-in functions provided by RuleScribe and learn how to use them to perform various actions within your rules.
+2. **[Built-in Functions](https://github.com/loghmanb/rulescribe/wiki/Built%E2%80%90in-Functions):** Explore the built-in functions provided by RuleScribe and learn how to use them to perform various actions within your rules.
 
 3. **Variable Scopes:** Understand how variable scopes work in RuleScribe and how you can define and manipulate variables within your rules.
 
