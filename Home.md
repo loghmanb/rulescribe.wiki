@@ -1,6 +1,4 @@
-Certainly! Here's the revised article with the added section:
-
----
+# RuleScribe (Typescript rule engine)
 
 ### Introduction
 
