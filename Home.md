@@ -1,4 +1,4 @@
-# RuleScribe (Typescript rule engine)
+# [RuleScribe](https://www.npmjs.com/package/rulescribe) (Typescript rule engine)
 
 ### Introduction
 
